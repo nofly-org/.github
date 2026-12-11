@@ -20,6 +20,8 @@ no account and no network.
 npx @nofly/agent check      # is this repo safe to hand to an agent?
 ```
 
+<img src="https://raw.githubusercontent.com/nofly-org/.github/main/profile/assets/check.gif" alt="nofly check on a repo with a malicious MCP server, a hidden instruction in CLAUDE.md and a committed API key" width="760">
+
 - **Use it:** [Quickstart](https://github.com/nofly-org/agent#quickstart) · [In CI](https://github.com/nofly-org/agent#use-it-in-ci) · [npm](https://www.npmjs.com/package/@nofly/agent) · [中文](https://github.com/nofly-org/agent/blob/main/README.zh-CN.md)
 - **Help build it:** [Good first issues](https://github.com/nofly-org/agent/contribute) · [Roadmap](https://github.com/nofly-org/agent/issues/49) · [Report a missed attack](https://github.com/nofly-org/agent/issues/new?template=detection_request.yml)
 - **Research:** [We read 27,000 MCP servers from 9,400 public repos](https://github.com/nofly-org/mcp-config-study) and [what coding agents may do without asking in 56,000 public repos](https://github.com/nofly-org/agent-config-study), with the data and scripts
