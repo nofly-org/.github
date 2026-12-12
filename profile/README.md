@@ -22,7 +22,9 @@ npx @nofly/agent check      # is this repo safe to hand to an agent?
 
 <img src="https://raw.githubusercontent.com/nofly-org/.github/main/profile/assets/check.gif" alt="nofly check on a repo with a malicious MCP server, a hidden instruction in CLAUDE.md and a committed API key" width="760">
 
-- **Use it:** [Quickstart](https://github.com/nofly-org/agent#quickstart) · [In CI](https://github.com/nofly-org/agent#use-it-in-ci) · [npm](https://www.npmjs.com/package/@nofly/agent) · [中文](https://github.com/nofly-org/agent/blob/main/README.zh-CN.md)
+- **Use it:** [Quickstart](https://github.com/nofly-org/agent#quickstart) · [In CI](https://github.com/nofly-org/agent#use-it-in-ci) · [npm](https://www.npmjs.com/package/@nofly/agent) · [中文](https://github.com/nofly-org/agent/blob/main/i18n/README.zh-CN.md) · [Español](https://github.com/nofly-org/agent/blob/main/i18n/README.es-ES.md)
+- **Harden your setup:** [Safe agent configs](https://github.com/nofly-org/secure-agent-configs) for Claude Code, Cursor, Codex, Gemini CLI and VS Code · [VS Code and Cursor extension](https://github.com/nofly-org/Nofly.Extensions) · [Browser Guard](https://github.com/nofly-org/Nofly.BrowserExtension)
+- **Data:** [Agent advisories](https://github.com/nofly-org/agent-advisories), malicious and hijacked packages that coding agents install, in OSV format · [Agent security benchmark](https://github.com/nofly-org/agent-security-benchmark), test cases that score any scanner, NoFly included
 - **Help build it:** [Good first issues](https://github.com/nofly-org/agent/contribute) · [Roadmap](https://github.com/nofly-org/agent/issues/49) · [Report a missed attack](https://github.com/nofly-org/agent/issues/new?template=detection_request.yml)
 - **Research:** [We read 27,000 MCP servers from 9,400 public repos](https://github.com/nofly-org/mcp-config-study) and [what coding agents may do without asking in 56,000 public repos](https://github.com/nofly-org/agent-config-study), with the data and scripts
 - **Read up:** [Awesome AI Agent Security](https://github.com/nofly-org/awesome-ai-agent-security), our curated list of tools, research and standards
